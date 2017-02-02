@@ -5,6 +5,8 @@ The following have been used in this program.
 Transformations: join, reduceByKey, sortByKey
 Actions: count, cache, saveasTextFile
 
-Documentation with the steps involved is available.
+Documentation with the steps involved is available at the link below.
+
+[Lab #2 Report](https://github.com/rah59/BigDataSpring2017/blob/master/Lab%20Assignment%20%232/Documentation/CS5542-Lab2-Report.docx)
 
 Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #2
