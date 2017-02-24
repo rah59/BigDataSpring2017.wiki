@@ -53,8 +53,8 @@ So the accuracy of classification was 73.33%
 
 First, We use unfiltered to create a server listening on a port(8080) to handle incoming requests for image classification services using the model that we generated in Q1. 
 
-We create a web client using standard HTML/CSS and jQuery. The webclient lets the user pick an image to send to the classification model using the Spark API. The webpage is shown below. The images are of the 5 people(classes) in the dataset. 
+We create a web client using standard HTML/CSS and jQuery. The webclient lets the user pick an image to send to the classification model using the Spark API. The webpage is shown below. The images are of the 5 people(classes) in the dataset. The model provides the right class 73.33% of the time as defined by the accuracy calculation above. For some reason, this code is straight forward but the result is not coming back to jQuery function, for it to hide the spinner and show the text message. The intelliJ console shows the right class.
 
 
 
-Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #4
+Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #5
