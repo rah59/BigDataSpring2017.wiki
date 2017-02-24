@@ -49,7 +49,12 @@ file:/C:/Users/Raj Anantharaman/Documents/CS5542/Tutorial4/cam_image_classificat
 
 So the accuracy of classification was 73.33%
 
-2) 
+2) Client Application using Spark API 
+
+First, We use unfiltered to create a server listening on a port(8080) to handle incoming requests for image classification services using the model that we generated in Q1. 
+
+We create a web client using standard HTML/CSS and jQuery. The webclient lets the user pick an image to send to the classification model using the Spark API. The webpage is shown below. The images are of the 5 people(classes) in the dataset. 
+
 
 
 Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #4
