@@ -151,4 +151,7 @@ We create a web client using standard HTML/CSS and jQuery. The webclient lets th
 
 Screenshots of the web simulator are below.
 
+![](https://github.com/rah59/BigDataSpring2017/blob/master/Lab%20Assignment%20%235/documentation/Screen%20Shot%202017-02-25%20at%202.48.49%20PM.png)
+
+
 Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #5
