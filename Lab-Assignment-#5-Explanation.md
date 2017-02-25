@@ -55,6 +55,100 @@ First, We use unfiltered to create a server listening on a port(8080) to handle 
 
 We create a web client using standard HTML/CSS and jQuery. The webclient lets the user pick an image to send to the classification model using the Spark API. The webpage is shown below. The images are of the 5 people(classes) in the dataset. The model provides the right class 73.33% of the time as defined by the accuracy calculation above. For some reason, this code is straight forward but the result is not coming back to jQuery function, for it to hide the spinner and show the text message. The intelliJ console shows the right class.
 
-3) I have started creating a simple api.ai conversational UI to allow users to schedule an appointment with the doctor. The goal is to use the API provided by practo to fulfill this request. However, at this time, I have only created entities and intents. 
+3) I have started creating a simple api.ai conversational UI to allow users to schedule an appointment with their doctor. Following is the request and response as seen on the web simulator.
+
+02/25/2017 @ 2:51PM
+
+**Request**
+
+{
+    "query": "dr. Smith",
+    "accessToken": "ya29.Glv9A5UdAj1G-LhrzId8gV2CaL53TQzZzbLslhNZPS4HvGTuVltLgdx8csWzVlxnfOdk5dBkEhl-5KFvZJLLl3VnZU3r3oCrk3OYFtA1tM46KSTXQ74oNmz6eGBl",
+    "expectUserResponse": true,
+    "conversationToken": "CiZDIzU4Y..."content_copy,
+    "debugInfo": {
+        "assistantToAgentDebug": {
+            "assistantToAgentJson": {
+                "user": {
+                    "user_id": "qq2Z9iCwpGgTgkCXTM6yKHhwkaN/3WYUzFWtaXERAK8="
+                },
+                "conversation": {
+                    "conversation_id": "1488055888102",
+                    "type": 2,
+                    "conversation_token": "[\"8acffb88-5270-4e71-96a4-8b8a5f7f9e42_id_dialog_context\",\"book_doctor_dialog_context\",\"book_doctor_dialog_params_providers\"]"
+                },
+                "inputs": [
+                    {
+                        "intent": "assistant.intent.action.TEXT",
+                        "raw_inputs": [
+                            {
+                                "input_type": 2,
+                                "query": "dr. Smith",
+                                "annotation_sets": []
+                            }
+                        ],
+                        "arguments": [
+                            {
+                                "name": "text",
+                                "raw_text": "dr. Smith",
+                                "text_value": "dr. Smith"
+                            }
+                        ]
+                    }
+                ],
+                "surface": {
+                    "capabilities": [
+                        {
+                            "name": "actions.capability.AUDIO_INPUT"
+                        },
+                        {
+                            "name": "actions.capability.AUDIO_OUTPUT"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}
+
+**Response**
+
+{
+    "response": "Hope you feel better! Booking your visit with Dr. Richard Smith for 2017-02-26 at 10:00:00\n",
+    "expectUserResponse": true,
+    "conversationToken": "CiZDIzU4Y..."content_copy,
+    "audioResponse": "//NExAASI..."content_copy,
+    "debugInfo": {
+        "agentToAssistantDebug": {
+            "agentToAssistantJson": {
+                "conversation_token": "[]",
+                "expect_user_response": true,
+                "expected_inputs": [
+                    {
+                        "input_prompt": {
+                            "initial_prompts": [
+                                {
+                                    "text_to_speech": "Hope you feel better! Booking your visit with Dr. Richard Smith for 2017-02-26 at 10:00:00"
+                                }
+                            ],
+                            "no_match_prompts": [],
+                            "no_input_prompts": []
+                        },
+                        "possible_intents": [
+                            {
+                                "intent": "assistant.intent.action.TEXT"
+                            }
+                        ],
+                        "speech_biasing_hints": [
+                            "$providers"
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}
+
+Screenshots of the web simulator are below.
 
 Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #5
