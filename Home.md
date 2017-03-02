@@ -7,3 +7,5 @@ Welcome to the BigDataSpring2017 wiki!
 [Lab Assignment #4 Explanation](https://github.com/rah59/BigDataSpring2017/wiki/Lab-Assignment-%234-Explanation)
 
 [Lab Assignment #5 Explanation](https://github.com/rah59/BigDataSpring2017/wiki/Lab-Assignment-%235-Explanation)
+
+[Lab Assignment #6 Explanation](https://github.com/rah59/BigDataSpring2017/wiki/Lab-Assignment-%236-Explanation)
