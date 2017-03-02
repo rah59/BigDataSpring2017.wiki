@@ -85,7 +85,9 @@ Confusion Matrix:
 
 I chose to use the "Mouth Sore" model that I had already created in Clarifai for the Project. The exercise ws to create the android app and pass a test image (sore.png) to Clarifai from the App. It took a lot of effort as I am running Android studio in Parallels on a MacBook PRo. Android emulator does not work in a parallels environment. In order to make this work, I had to install Visual studio emulator for android and then wrestle with Android studio to sense it. After all the work, here are the screenshots of the app as it exists now.
 
+![](https://github.com/rah59/BigDataSpring2017/blob/master/Lab%20Assignment%20%236/Documentation/Screen%20Shot%202017-03-02%20at%2010.35.49%20AM.png)
+
+![](https://github.com/rah59/BigDataSpring2017/blob/master/Lab%20Assignment%20%236/Documentation/Screen%20Shot%202017-03-02%20at%2010.39.24%20AM.png)
 
 
-
-Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #5
+Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #6
