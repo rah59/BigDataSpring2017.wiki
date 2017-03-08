@@ -12,6 +12,8 @@ Graphs were created using the matplotlib library and snapshots of the model when
 
 ![](https://github.com/rah59/BigDataSpring2017/blob/master/Lab%20Assignment%20%237/Documentation/Screenshot%20from%202017-03-08%2016_20_55.png)
 
+The model indicates that as the age of the home increases, the price decreases.
+
 Following is a snapshot of the training cost and testing cost that is associated with the model.
 
 ![](https://github.com/rah59/BigDataSpring2017/blob/master/Lab%20Assignment%20%237/Documentation/Screenshot%20from%202017-03-08%2016_24_55.png)
