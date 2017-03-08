@@ -2,7 +2,7 @@
 
 The goal was to use the Boston housing dataset and use Tensorflow to create a Linear regression model. 
 
-The Boston dataset has 14 different variables for 500 houses. I chose to split up the dataset into a training dataset of 400 and a test dataset of 100. I converted the dataset to a CSV file.
+The Boston dataset has 14 different variables for 500 houses. I chose to use 10 of the variables and split up the dataset into a training dataset of 400 and a test dataset of 100. I converted the dataset to a CSV file.
 
 I used the pandas library to read the CSV into a numpy array. To utilize the time that was available after wrestling with getting tensorflow to install in virtualenv correctly, I chose to implement a Linear regression model with one X and one Y. I chose to create a model to see the relation between "**age of a home**" and its "**price**".
 
