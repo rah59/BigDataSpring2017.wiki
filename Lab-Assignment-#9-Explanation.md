@@ -1,5 +1,5 @@
-Tensorflow Programming
-The goal was to use a custom dataset dataset that we have not seen and use Tensorflow to create a Softmax Classification.
+1) Tensorflow Programming
+The goal was to implement a CNN model using Tensorflow for image classification in a dataset.
 
 The dataset that I chose was the CIFAR-10 dataset.
 
@@ -17,6 +17,11 @@ Frog
 Horse
 Ship
 Truck
+
+I chose to use the Keras API to perform some of the operations in this program. Keras is a high-level neural networks API, written in Python and capable of running on top of TensorFlow. Keras was installed in a seperate virtual environment along with Python 2.7.
+
+The training took an enormous amount of time.
+
 Following are the tensorboard captures of the classification.
 
 
@@ -31,7 +36,7 @@ Following are the tensorboard captures of the classification.
 
 
 
-Cardboard App
-The project that I am working on is to classify mouth sores into cold sores and canker sores. I used the video player application to show a video explaining what is a cold sore and how it is caused. The code was adopted from the video player application that was provided.
+2) Client App incorporating Clarifai API
+The project was to develop a Web-based Application for Visual Question Answering that can take input from a conversation UI and feed it to a client app that can stream to a web UI. I continued to use the Animals Genie app that was provided for Google conversational device. However, I implemented a new model in Clarifai to classify the provided images into four concepts animal, horse, cat and dog. The Client App used this model and the search function with concept API function to get a listing of images that Clarifai thought matched the model. These images were streamed to the web UI.
 
-Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #8
+Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #9
