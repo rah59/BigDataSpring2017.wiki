@@ -13,6 +13,9 @@ I chose upto 20 random images from the dog class and the horse class. The incept
 
 Following are the tensorboard captures of the classification.
 
+![Accuracy and Cross Entropy of the model]
+(https://github.com/rah59/BigDataSpring2017/blob/master/Lab%20assignment%20%2310a/Documentation/Screenshot%20from%202017-04-06%2021_48_27.png)
 
+![Activations for training and validation](https://github.com/rah59/BigDataSpring2017/blob/master/Lab%20assignment%20%2310a/Documentation/Screenshot%20from%202017-04-06%2021_49_18.png)
 
 Code is available at http://github.com/rah59/BigDataSpring2017 under Lab Assignment #10a
