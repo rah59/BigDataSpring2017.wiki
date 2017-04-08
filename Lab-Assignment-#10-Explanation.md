@@ -5,7 +5,7 @@ The dataset that I chose was the CIFAR-10 dataset.
 
 The CIFAR-10 dataset consists of 60000 32x32 color images in 10 classes, with 6000 images per class. There are 50000 training images and 10000 test images.
 
-Following are the classes in the dataset. The classes are completely mutually exclusive. There is no overlap between automobiles and trucks.
+Following are the classes in the dataset. The classes are completely mutually exclusive. There is no overlap between dog and horse.
 
 Airplane Automobile Bird Cat Deer Dog Frog Horse Ship Truck
 
